@@ -1,0 +1,5 @@
+Chapter 1: Introduction
+
+The rapid proliferation of Internet of Things devices has fundamentally altered the landscape of modern cybersecurity. This thesis explores the intersection of federated learning and edge computing, addressing a critical gap in the current literature on privacy-preserving anomaly detection. By examining the underlying mechanisms of model degradation under non-independent and identically distributed data, this study aims to provide a comprehensive framework for understanding the privacy–utility trade-off in distributed intrusion detection.
+
+The primary objective of this research is to determine the efficacy of an adaptive aggregation strategy within a simulated edge-network environment. Through a series of empirical analyses, this dissertation argues that adaptive aggregation improves anomaly-detection accuracy while preserving client privacy. Ultimately, these findings contribute to both theoretical knowledge and practical applications in the field of cybersecurity.
