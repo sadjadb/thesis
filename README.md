@@ -1,2 +1,3 @@
-# thesis
-A repository for thesis project
+# Thesis
+This repository is for thesis project.
+This project is organized by different chapters.
