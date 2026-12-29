@@ -1,2 +1,4 @@
 This is Chapter Three.
 In this chapter we introduce the methodology.
+
+Methodology is about the methods and tools we use to test our hypothesis and therefore try to reach a conclusion.
