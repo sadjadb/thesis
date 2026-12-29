@@ -1,2 +1,3 @@
-This is Chapter Three.
-In this chapter we introduce the methodology.
+Chapter 3: Methodology
+
+This chapter describes the experimental framework used to evaluate the adaptive aggregation strategy. It first defines the simulated edge-network environment, including the device configuration, data partitioning scheme, and non-independent and identically distributed data settings. The chapter then specifies the federated training protocol, the adaptive client-weighting mechanism, and the baseline aggregation methods used for comparison. Finally, it outlines the evaluation metrics—anomaly-detection accuracy and privacy preservation—and the statistical procedures applied to the experimental results [Citation].
