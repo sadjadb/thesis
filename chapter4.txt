@@ -1,1 +1,3 @@
-This is chapter 4.
+Chapter 4: Results
+
+This chapter presents the experimental results obtained from the simulated edge-network environment. It first reports the anomaly-detection accuracy of the adaptive aggregation strategy compared with the baseline methods across varying data distributions. The chapter then examines the privacy-preservation metrics, highlighting the observed privacy–utility trade-off. Finally, it summarizes the statistical analysis of the results and identifies the conditions under which adaptive aggregation performs most effectively [8].
